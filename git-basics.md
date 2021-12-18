@@ -1,0 +1,1 @@
+https://devconnected.com/how-to-switch-branch-on-git/
